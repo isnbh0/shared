@@ -45,7 +45,7 @@ Use this only when the target is Claude Code and the user wants marketplace inst
 /plugin install whiteboard@isnbh0
 ```
 
-Only the fourteen plugins above are published to the Claude Code marketplace. The `whiteboard` plugin holds the single `whiteboard` skill, an application that needs Node 24 or later and pnpm 9 or later. The `zoomdoc` and `tractatus` skills are included in `doctype`. The `mapreduce`, `chunked`, `anytime`, `packet`, `calibrate`, `leeway`, `landscaping`, `doubt`, `consensus`, `seq`, `rigor`, `orchestrate`, `askme`, `delegate`, `tmi`, `dry-run`, `timeless`, `dredge`, `timestamp`, and `new` skills are included in the `macros` plugin. The `my` plugin contains twenty-three skills and macros, including its own `tractatus` renderer and the `video-knowhow` knowledge base. The `pictogram` skill is included in `labs`. The `action-flow`, `artifact-process-flow`, `multi-view`, and `numbered-edges` skills are included in `merbook`. The remaining skills (report-writer, rigorous-debug, phaser) must be installed via direct copy or symlink.
+Only the fourteen plugins above are published to the Claude Code marketplace. The `whiteboard` plugin holds the single `whiteboard` skill, an application that needs Node 24 or later and pnpm 9 or later. The `zoomdoc` and `tractatus` skills are included in `doctype`. The `mapreduce`, `chunked`, `anytime`, `packet`, `calibrate`, `leeway`, `landscaping`, `doubt`, `consensus`, `seq`, `rigor`, `orchestrate`, `askme`, `delegate`, `tmi`, `dry-run`, `timeless`, `dredge`, `timestamp`, and `new` skills are included in the `macros` plugin. The `my` plugin contains twenty-four skills and macros, including its own `tractatus` renderer and the `video-knowhow` knowledge base. The `pictogram` skill is included in `labs`. The `action-flow`, `artifact-process-flow`, `multi-view`, and `numbered-edges` skills are included in `merbook`. The remaining skills (report-writer, rigorous-debug, phaser) must be installed via direct copy or symlink.
 
 The former `zoomdoc@isnbh0` plugin identifier is retired. Install `doctype@isnbh0` for both document skills; existing zoomdoc HTML documents remain usable. For a direct install, copy `plugins/doctype/skills/zoomdoc/` or `plugins/doctype/skills/tractatus/`.
 
@@ -163,6 +163,7 @@ Bundled skills (all under `plugins/my/skills/`):
 - `visual-grounding` - build visual systems from semantic structure and inspect rendered output
 - `tractatus` - author and render a navigable outline page with a standalone renderer
 - `simple-now` - do the useful simple thing and record a robust follow-up
+- `crazy-boss` - set a ridiculous north star, chase it in earnest with quality held fixed, and report the honest distance
 - `complexity-panel` - convene cold, read-only reviewers to map accidental complexity and rank cleanup
 - `codex-image-gen` - explicitly generate new images or edit local reference images through authenticated Codex with byte verification, measured metadata, and recovery without regeneration
 - `video-knowhow` - consult bundled practice notes, a starter, and a runnable showcase when making, reviewing, or directing video made with code
@@ -327,7 +328,8 @@ shared/
 │   ├── my/
 │   │   ├── .claude-plugin/plugin.json
 │   │   ├── README.md
-│   │   └── skills/                    # 23 independent skill directories
+│   │   └── skills/                    # 24 independent skill directories
+│   │       ├── crazy-boss/             # SKILL.md, invocation policy
 │   │       ├── slow-down/              # SKILL.md
 │   │       └── codex-image-gen/        # SKILL.md, config example, runner, tests, invocation policy
 │   ├── phaser/
