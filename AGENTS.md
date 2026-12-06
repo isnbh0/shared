@@ -1,5 +1,15 @@
 # Developer Guide
 
+## Shell calls
+
+Keep agent shell calls checkable by the permission system: plain single
+commands, no heredocs, no `sh -c`/`zsh -c`/`python -c` inline scripts, no
+`source <(...)` or `eval`. Write files (commit messages, helper scripts,
+skill examples) with the file tool, then run them or `git commit -F <file>`.
+Pass this rule on in every subagent brief. Product code and skill examples
+that legitimately embed heredocs as CONTENT are unaffected — the rule is
+about the agent's own shell calls.
+
 ## Commit discipline
 
 Commit changes routinely to preserve traceability. Use judgment to choose
